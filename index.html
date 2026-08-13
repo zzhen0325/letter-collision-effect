@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Hanging Rounded Grid Collision</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <div id="dialkitRoot"></div>
+
+    <main class="scene" aria-label="Hanging rounded rectangle physics lettering">
+      <canvas id="world" aria-hidden="true"></canvas>
+      <div id="fallback" class="fallback" role="status">
+        Matter.js 没有加载成功，请联网后刷新。
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
